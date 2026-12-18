@@ -2,7 +2,7 @@
   "name": "dreamtopia-website",
   "compatibility_date": "2026-12-18",
   "assets": {
-    "directory": "./dist",
+    "directory": "./out",
     "not_found_handling": "single-page-application"
   }
 }
