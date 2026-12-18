@@ -1,0 +1,83 @@
+export const programCategories = [
+  {
+    id: 'corporate',
+    title: '기업교육',
+    en: 'Corporate Training',
+    icon: 'ri-building-2-line',
+    desc: '조직의 성장을 이끄는 맞춤형 기업교육과 직무·법정의무교육, 근로자 지원(EAP) 프로그램을 원스톱으로 제공합니다.',
+    image: 'https://readdy.ai/api/search-image?query=Medium%20shot%20of%20a%20confident%20Korean%20female%20corporate%20instructor%20smiling%20and%20presenting%20to%20a%20small%20group%20of%20employees%20seated%20at%20tables%2C%20faces%20clearly%20visible%20and%20evenly%20lit%2C%20bright%20airy%20seminar%20room%20with%20large%20windows%2C%20light%20blue%20and%20white%20interior%20palette%2C%20shallow%20depth%20of%20field%2C%20clean%20minimal%20editorial%20photography%2C%20natural%20daylight&width=900&height=520&seq=dt-corp-02&orientation=landscape&nocache=true',
+    courses: [
+      '기업 서비스 직무 기본 교육 프로그램',
+      '일 학습 병행제',
+      '사업주 직업능력개발훈련',
+      '근로자 지원프로그램',
+      '스트레스 클리닉 EAP 프로그램',
+      '법정의무교육',
+    ],
+  },
+  {
+    id: 'student',
+    title: '취업/학생 교육',
+    en: 'Career & Student Education',
+    icon: 'ri-graduation-cap-line',
+    desc: '중·고등학생의 진로 설계부터 청년·중장년의 성공적인 취업과 재도약까지, 대상과 목표에 맞춘 실전형 교육 프로그램을 운영합니다.',
+    image: 'https://readdy.ai/api/search-image?query=Warm%20close-up%20of%20a%20Korean%20career%20coach%20and%20a%20young%20job%20seeker%20sitting%20face%20to%20face%20and%20practicing%20an%20interview%2C%20both%20upper%20bodies%20and%20facial%20expressions%20clearly%20visible%2C%20calm%20bright%20consulting%20room%20with%20light%20blue%20and%20white%20palette%2C%20clean%20minimal%20editorial%20photography%2C%20soft%20natural%20daylight&width=900&height=520&seq=dt-job-02&orientation=landscape&nocache=true',
+    courses: [
+      '중·고등 교육',
+      '성공취업 교육 프로그램',
+      '공기업/대기업 NCS기반 블라인드 채용 프로그램',
+      '대기업 맞춤형 취업 프로그램',
+      '중장년 교육',
+    ],
+  },
+  {
+    id: 'startup',
+    title: '창업교육',
+    en: 'Start-up Training',
+    icon: 'ri-rocket-2-line',
+    desc: '아이디어 발굴부터 사업화까지, 예비·초기 창업자를 위한 단계별 실전 창업 교육을 운영합니다.',
+    image: 'https://readdy.ai/api/search-image?query=Medium%20shot%20of%20three%20Korean%20university%20students%20laughing%20and%20discussing%20startup%20ideas%20in%20front%20of%20a%20whiteboard%20covered%20in%20sticky%20notes%2C%20faces%20and%20hand%20gestures%20clearly%20visible%2C%20bright%20creative%20workspace%2C%20light%20blue%20and%20white%20palette%2C%20clean%20minimal%20editorial%20photography%2C%20natural%20daylight&width=900&height=520&seq=dt-startup-02&orientation=landscape&nocache=true',
+    courses: [
+      '대학생 Start-up Camp',
+      '실전! 창업교육 프로그램 (30시간)',
+      '맞춤형 창업교육 프로그램',
+      '초기(예비) 창업자를 위한 창업 아카데미 과정 (48시간)',
+      '모듈별 커리큘럼',
+    ],
+  },
+  {
+    id: 'research',
+    title: '리서치 서비스',
+    en: 'Research Service',
+    icon: 'ri-file-search-line',
+    desc: '교육·인재개발 의사결정에 필요한 실증 데이터를 설문, 인터뷰, 통계 분석으로 수집하고 분석 리포트를 제공합니다.',
+    image: 'https://readdy.ai/api/search-image?query=Close-up%20of%20two%20Korean%20research%20consultants%20discussing%20beside%20a%20laptop%20showing%20survey%20charts%2C%20upper%20bodies%20and%20focused%20expressions%20clearly%20visible%2C%20notebooks%20and%20documents%20on%20the%20desk%2C%20bright%20minimal%20office%2C%20light%20blue%20and%20white%20palette%2C%20clean%20editorial%20photography%2C%20natural%20daylight&width=900&height=520&seq=dt-research-01&orientation=landscape&nocache=true',
+    courses: [
+      '교육 니즈 진단 리서치',
+      '조직문화 진단 리서치',
+      '교육 성과 분석 리서치',
+      '정책·시장 조사 리서치',
+    ],
+  },
+  {
+    id: 'traditional-market',
+    title: '전통시장활성화 사업',
+    en: 'Traditional Market',
+    icon: 'ri-store-3-line',
+    desc: '전통시장과 골목상권의 경쟁력을 높이기 위한 상인 역량 강화 교육과 활성화 컨설팅을 운영합니다.',
+    image: 'https://readdy.ai/api/search-image?query=Close-up%20of%20a%20friendly%20Korean%20traditional%20market%20merchant%20smiling%20behind%20a%20stall%20of%20fresh%20produce%2C%20upper%20body%20and%20face%20clearly%20visible%2C%20colorful%20shop%20signs%20softly%20blurred%20in%20the%20background%2C%20warm%20inviting%20daylight%2C%20clean%20editorial%20documentary%20photography&width=900&height=520&seq=dt-market-01&orientation=landscape&nocache=true',
+    courses: [
+      '전통시장 활성화 컨설팅',
+      '상인 역량 강화 교육',
+      '청년 상인·점포 육성 프로그램',
+      '시장 브랜딩·디지털 전환 교육',
+    ],
+  },
+];
+
+export const stats = [
+  { value: '1,200+', label: '누적 교육 과정' },
+  { value: '85,000+', label: '누적 교육생' },
+  { value: '340+', label: '협력 기관·기업' },
+  { value: '96%', label: '교육 만족도' },
+];
