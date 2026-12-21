@@ -1,3 +1,6 @@
+import kimPortrait from '../assets/instructors/kim-aehyang.png';
+import yuPortrait from '../assets/instructors/yu-mihee.webp';
+
 export const instructors = [
   {
     slug: 'kim-aehyang',
@@ -6,15 +9,23 @@ export const instructors = [
     modalRole: '협동조합 드림토피아 이사장',
     fields: ['경영컨설팅', '기업교육', 'HRD', '산업안전', 'ESG'],
     intro:
-      '경영학 박사로 협동조합 드림토피아 이사장 및 영산대학교 외래강사로 활동하고 있습니다. 기업교육과 경영컨설팅, 인재육성 분야에서 이론과 현장을 함께 다루는 교육을 진행합니다.',
-    photo: 'https://public.readdy.ai/ai/img_res/0c2815f0-7488-4f9e-86ca-05c1916203c6.png',
-    image: 'https://public.readdy.ai/ai/img_res/0c2815f0-7488-4f9e-86ca-05c1916203c6.png',
-    detailImage: 'https://public.readdy.ai/ai/img_res/0c2815f0-7488-4f9e-86ca-05c1916203c6.png',
-    photoTop: 6,
-    photoHeight: 200,
-    careers: ['現 협동조합 드림토피아 이사장', '現 영산대학교 산업안전방재학과 외래강사'],
+      '경영학 박사로 협동조합 드림토피아 이사장 및 영산대학교 외래강사로 활동하고 있으며, 기업교육, 경영컨설팅, 마케팅 및 인재육성 관련 경력을 보유하고 있습니다.',
+    image:
+      kimPortrait,
+    detailImage:
+      kimPortrait,
+    imageFit: 'cover',
+    cardPhotoClass: 'instructor-photo-kim-card',
+    detailPhotoClass: 'instructor-photo-kim-detail',
+    careers: [
+      '現 협동조합 드림토피아 이사장',
+      '現 영산대학교 산업안전방재학과 외래강사',
+    ],
     details: {
-      careers: ['現 협동조합 드림토피아 이사장', '現 영산대학교 산업안전방재학과 외래강사'],
+      careers: [
+        '現 협동조합 드림토피아 이사장',
+        '現 영산대학교 산업안전방재학과 외래강사',
+      ],
       education: [
         '국립부경대학교 경영컨설팅학과 경영학 박사 (2022.09.01 ~ 2024.08.20)',
         '대구대학교 복지상담학과 상담학 석사 (2016.03.02 ~ 2018.08.22)',
@@ -107,21 +118,6 @@ export const instructors = [
           issuedAt: '2023.09.01',
         },
         {
-          name: 'ISO 9001 / 45001 / 14001 인증심사원',
-          issuer: 'IAS, APCB',
-          issuedAt: '2026.03.04',
-        },
-        {
-          name: 'ISO 42001 / 27001 / 27701 인증심사원',
-          issuer: 'IAS, APCB',
-          issuedAt: '2026.07.18',
-        },
-        {
-          name: 'ISO 22000 / 50001 / 37001',
-          issuer: 'IAS, APCB',
-          issuedAt: '2026.08.13',
-        },
-        {
           name: 'ESG보고서검증원',
           issuer: '(사)한국사회공헌연구원',
           issuedAt: '2024.10.01',
@@ -131,6 +127,18 @@ export const instructors = [
           issuer: '한국생산성본부',
           issuedAt: '2026.05.17',
         },
+      ],
+      isoCertificates: [
+        { code: 'ISO 9001', name: '품질경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.03.04' },
+        { code: 'ISO 14001', name: '환경경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.03.04' },
+        { code: 'ISO 45001', name: '안전보건경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.03.04' },
+        { code: 'ISO 50001', name: '에너지경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.08.13' },
+        { code: 'ISO/IEC 42001', name: '인공지능경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.07.18' },
+        { code: 'ISO/IEC 27001', name: '정보보호경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.07.18' },
+        { code: 'ISO/IEC 27701', name: '개인정보보호경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.07.18' },
+        { code: 'ISO 37001', name: '부패방지경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.08.13' },
+        { code: 'ISO 37301', name: '규범준수경영시스템' },
+        { code: 'ISO 22000', name: '식품안전경영시스템', issuer: 'IAS, APCB', issuedAt: '2026.08.13' },
       ],
     },
   },
@@ -142,11 +150,15 @@ export const instructors = [
     fields: ['교육컨설팅', 'HRD', 'CS교육'],
     intro:
       '교육학을 기반으로 기업교육과 교육컨설팅을 수행하며, 고객 서비스 및 직무 역량 향상을 위한 교육을 진행하는 전문 강사입니다.',
-    photo: 'https://public.readdy.ai/ai/img_res/a89fd5be-8c8d-48db-b27e-6e4c26fea4e3.png',
-    image: 'https://public.readdy.ai/ai/img_res/a89fd5be-8c8d-48db-b27e-6e4c26fea4e3.png',
-    detailImage: 'https://public.readdy.ai/ai/img_res/a89fd5be-8c8d-48db-b27e-6e4c26fea4e3.png',
-    photoTop: 10,
-    photoHeight: 245,
+    image:
+      yuPortrait,
+    detailImage:
+      yuPortrait,
+    imageFit: 'cover',
+    imagePosition: '50% 0%',
+    imageTransform: 'scale(1.3)',
+    imageTransformOrigin: '100% 20%',
+    detailImagePosition: '84% 0%',
     careers: [
       '現 나우리 교육컨설팅 대표',
       '現 협동조합 드림토피아 교육이사',

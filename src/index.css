@@ -101,6 +101,39 @@ body {
   background-color: oklch(var(--background-400));
 }
 
+/* 김애향 이사장 프로필 사진 - 카드/상세 프로필별 크롭 최적화 */
+.instructor-photo-kim-card {
+  position: absolute;
+  display: block;
+  width: 130%;
+  max-width: none;
+  height: auto;
+  top: 5.1%;
+  left: 89%;
+  transform: translate(-89%, -27.5%);
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .instructor-photo-kim-card {
+    width: clamp(100%, 130%, 490px);
+  }
+}
+
+.instructor-photo-kim-detail {
+  object-fit: cover;
+  object-position: 50% 20%;
+  transform: scale(1.3);
+  transform-origin: 89% 90%;
+}
+
+@media (min-width: 768px) {
+  .instructor-photo-kim-detail {
+    object-position: 74% 0%;
+    transform-origin: 50% 77%;
+  }
+}
+
 .form-assist-field {
   position: absolute;
   width: 1px;
@@ -111,4 +144,36 @@ body {
   clip: rect(0 0 0 0);
   white-space: nowrap;
   border: 0;
+}
+/* Keep wide mobile photo windows from clipping the instructor's chin. */
+.instructor-portrait {
+  container-type: size;
+}
+@media (max-width: 767px) {
+  .instructor-portrait {
+    min-height: 42vw;
+  }
+  @container (min-aspect-ratio: 8 / 5) {
+    .instructor-photo-kim-detail {
+      inset: 8% auto auto 89%;
+      width: clamp(100%, 130%, 205cqh);
+      max-width: none;
+      height: auto;
+      transform: translate(-89%, -27.5%);
+    }
+  }
+}
+@media (max-width: 767px) and (min-aspect-ratio: 4 / 5) {
+  .instructor-dialog {
+    flex-direction: row;
+  }
+  .instructor-portrait {
+    height: auto;
+    min-height: 0;
+    width: 36%;
+  }
+  .instructor-photo-kim-detail {
+    object-position: 74% 0%;
+    transform-origin: 50% 77%;
+  }
 }

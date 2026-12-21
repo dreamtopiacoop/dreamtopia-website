@@ -36,6 +36,7 @@ export interface StudentCourse {
     groups?: CourseModule[];
     tables?: CourseInfoTable[];
   };
+  diagram?: CourseDiagram;
   procedure?: CourseProcedure;
   features: CourseFeature[];
 }

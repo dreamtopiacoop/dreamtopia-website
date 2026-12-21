@@ -20,6 +20,13 @@ export interface InstructorCertificate {
   issuedAt?: string;
 }
 
+export interface InstructorIsoCertificate {
+  issuer?: string;
+  issuedAt?: string;
+  code: string;
+  name: string;
+}
+
 export interface InstructorDetail {
   careers: string[];
   education: string[];
@@ -27,6 +34,7 @@ export interface InstructorDetail {
   educationList?: InstructorEducationEntry[];
   publications?: InstructorPublication[];
   certificates?: InstructorCertificate[];
+  isoCertificates?: InstructorIsoCertificate[];
 }
 
 export interface Instructor {
@@ -37,12 +45,17 @@ export interface Instructor {
   fields: string[];
   intro?: string;
   photo?: string;
+  photoTop?: number;
+  photoHeight?: number;
   image?: string;
   detailImage?: string;
-  /** 4:3 사진 프레임에서 사진 상단이 떨어지는 위치(%) */
-  photoTop?: number;
-  /** 4:3 사진 프레임 높이 대비 사진 높이(%) */
-  photoHeight?: number;
+  imageFit?: 'cover' | 'contain';
+  imagePosition?: string;
+  imageTransform?: string;
+  imageTransformOrigin?: string;
+  detailImagePosition?: string;
+  cardPhotoClass?: string;
+  detailPhotoClass?: string;
   careers?: string[];
   details?: InstructorDetail;
   pendingNote?: string;
