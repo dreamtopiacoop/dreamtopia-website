@@ -76,7 +76,7 @@ export default function AboutHistory() {
               </li>
               <li className="flex items-start gap-3">
                 <i className="ri-phone-line text-primary-500 mt-0.5"></i>
-                051-893-3600 (평일 09:00 ~ 18:00)
+                051-893-3600 (평일 09:00 ~ 17:00)
               </li>
               <li className="flex items-start gap-3">
                 <i className="ri-mail-line text-primary-500 mt-0.5"></i>

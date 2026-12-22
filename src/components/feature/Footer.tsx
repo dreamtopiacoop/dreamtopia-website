@@ -39,7 +39,7 @@ export default function Footer() {
           </ul>
         </div>
         <div className="lg:self-end lg:text-right">
-          <p className="text-xs text-foreground-500">상담 시간 · 평일 09:00 ~ 18:00</p>
+          <p className="text-xs text-foreground-500">상담 시간 · 평일 09:00 ~ 17:00</p>
           <p className="mt-2 text-xs text-foreground-500">© 2026 Dreamtopia. All rights reserved.</p>
         </div>
       </div>

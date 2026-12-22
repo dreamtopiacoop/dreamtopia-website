@@ -18,7 +18,7 @@ const categoryCourses: Record<string, string[]> = {
 const categories = Object.keys(categoryCourses);
 
 const guides = [
-  { icon: 'ri-phone-line', title: '전화 상담', text: '051-893-3600', sub: '평일 09:00 ~ 18:00' },
+  { icon: 'ri-phone-line', title: '전화 상담', text: '051-893-3600', sub: '평일 09:00 ~ 17:00' },
   { icon: 'ri-mail-line', title: '이메일', text: 'dreamtopia_coop@naver.com', sub: '24시간 접수 가능' },
   { icon: 'ri-time-line', title: '회신 안내', text: '영업일 기준 1일 이내', sub: '담당 컨설턴트가 연락드립니다' },
 ];
